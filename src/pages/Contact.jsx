@@ -1,5 +1,6 @@
 import React from 'react';
 import AppointmentForm from '../components/AppointmentForm';
+import { PHONE_DISPLAY } from '../constants/contact';
 
 const Contact = () => {
   return (
@@ -23,7 +24,7 @@ const Contact = () => {
               <span className="material-symbols-outlined text-primary text-3xl">call</span>
               <div>
                 <h3 className="font-label-sm text-label-sm text-secondary uppercase tracking-widest mb-2">Call Us</h3>
-                <p className="font-body-md text-body-md text-on-background">+91 9456296100</p>
+                <p className="font-body-md text-body-md text-on-background">{PHONE_DISPLAY}</p>
               </div>
             </div>
             <div className="glass-panel p-8 rounded-lg flex items-start space-x-6 hover:-translate-y-1 transition-transform duration-400">
@@ -63,7 +64,7 @@ const Contact = () => {
         {/* Right Column: Form & Hours */}
         <div className="lg:col-span-7 space-y-12">
           {/* Contact Form */}
-          <div className="glass-panel p-10 lg:p-14 rounded-lg relative overflow-hidden">
+          <div className="glass-panel p-6 sm:p-10 lg:p-14 rounded-lg relative overflow-visible">
             <div className="absolute top-0 right-0 w-64 h-64 bg-primary/5 blur-[100px] rounded-full"></div>
             <h2 className="font-headline-lg text-headline-lg text-secondary mb-8">Send an Inquiry</h2>
             <AppointmentForm variant="underline" submitButtonText="Send Message" />

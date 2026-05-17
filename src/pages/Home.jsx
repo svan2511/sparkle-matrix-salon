@@ -8,6 +8,7 @@ import hairStylingImg from '../assets/indian_hair.png';
 import hairBeforeImg from '../assets/indian_hair_before.png';
 import hairAfterImg from '../assets/indian_hair_after.png';
 import AppointmentForm from '../components/AppointmentForm';
+import { WHATSAPP_NUMBER, PHONE_DISPLAY, PHONE_TEL } from '../constants/contact';
 
 const testimonials = [
   {
@@ -252,7 +253,7 @@ const Home = () => {
                 <li>✓ 1 Deep Conditioning Spa</li>
                 <li>✓ 10% off Retail Products</li>
               </ul>
-              <a href="https://wa.me/919456296100?text=Hi%20Sparkle%20Matrix%2C%20I%20am%20interested%20in%20joining%20the%20Radiance%20Plan%20membership." target="_blank" rel="noopener noreferrer" className="w-full btn-secondary py-3 font-label-sm uppercase tracking-widest rounded-DEFAULT mt-auto text-center block">Join Now</a>
+              <a href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hi%20Sparkle%20Matrix%2C%20I%20am%20interested%20in%20joining%20the%20Radiance%20Plan%20membership.`} target="_blank" rel="noopener noreferrer" className="w-full btn-secondary py-3 font-label-sm uppercase tracking-widest rounded-DEFAULT mt-auto text-center block">Join Now</a>
             </div>
             <div className="glass-panel p-8 rounded-xl border border-secondary hover:border-secondary/80 card-hover transform scale-105 shadow-2xl relative bg-surface-container-high flex flex-col z-10">
               <div className="absolute top-0 right-0 bg-secondary text-on-secondary px-3 py-1 font-label-sm text-[10px] rounded-bl-lg rounded-tr-xl tracking-widest">POPULAR</div>
@@ -264,7 +265,7 @@ const Home = () => {
                 <li>✓ Free Manicure/Pedicure</li>
                 <li>✓ Priority Booking</li>
               </ul>
-              <a href="https://wa.me/919456296100?text=Hi%20Sparkle%20Matrix%2C%20I%20am%20interested%20in%20joining%20the%20Luminous%20Elite%20membership." target="_blank" rel="noopener noreferrer" className="w-full btn-primary py-3 font-label-sm uppercase tracking-widest rounded-DEFAULT mt-auto text-center block">Join Now</a>
+              <a href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hi%20Sparkle%20Matrix%2C%20I%20am%20interested%20in%20joining%20the%20Luminous%20Elite%20membership.`} target="_blank" rel="noopener noreferrer" className="w-full btn-primary py-3 font-label-sm uppercase tracking-widest rounded-DEFAULT mt-auto text-center block">Join Now</a>
             </div>
             <div className="glass-panel p-8 rounded-xl border border-primary/20 hover:border-primary/50 card-hover flex flex-col">
               <h3 className="font-headline-md text-xl mb-2 text-on-surface">Bridal Bliss</h3>
@@ -274,7 +275,7 @@ const Home = () => {
                 <li>✓ Pre-wedding Trials</li>
                 <li>✓ On-location Services</li>
               </ul>
-              <a href="https://wa.me/919456296100?text=Hi%20Sparkle%20Matrix%2C%20I%20am%20interested%20in%20the%20Bridal%20Bliss%20custom%20package." target="_blank" rel="noopener noreferrer" className="w-full btn-secondary py-3 font-label-sm uppercase tracking-widest rounded-DEFAULT mt-auto text-center block">Inquire</a>
+              <a href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hi%20Sparkle%20Matrix%2C%20I%20am%20interested%20in%20the%20Bridal%20Bliss%20custom%20package.`} target="_blank" rel="noopener noreferrer" className="w-full btn-secondary py-3 font-label-sm uppercase tracking-widest rounded-DEFAULT mt-auto text-center block">Inquire</a>
             </div>
           </div>
         </div>
@@ -413,10 +414,10 @@ const Home = () => {
             <h2 className="font-display-lg text-headline-lg mb-6 text-on-surface">Ready for your <span className="text-secondary italic">Transformation?</span></h2>
             <p className="font-body-md text-on-surface-variant mb-8 max-w-lg">Book your appointment today and step into a world of luxury and elegance.</p>
             <div className="flex flex-col sm:flex-row gap-6 mb-8">
-              <a className="flex items-center justify-center gap-3 font-headline-md text-lg text-primary hover:text-secondary transition-colors" href="tel:+919456296100">
-                <span className="material-symbols-outlined p-3 rounded-full bg-primary/10">call</span> +91 9456296100
+              <a className="flex items-center justify-center gap-3 font-headline-md text-lg text-primary hover:text-secondary transition-colors" href={PHONE_TEL}>
+                <span className="material-symbols-outlined p-3 rounded-full bg-primary/10">call</span> {PHONE_DISPLAY}
               </a>
-              <a className="flex items-center justify-center gap-3 font-headline-md text-lg text-primary hover:text-secondary transition-colors" href="https://wa.me/919456296100">
+              <a className="flex items-center justify-center gap-3 font-headline-md text-lg text-primary hover:text-secondary transition-colors" href={`https://wa.me/${WHATSAPP_NUMBER}`}>
                 <span className="material-symbols-outlined p-3 rounded-full bg-primary/10">chat</span> WhatsApp Us
               </a>
             </div>
