@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .glass-panel {
+      background: rgba(18, 20, 12, 0.6);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid transparent;
+      border-image: linear-gradient(to bottom right, rgba(255, 255, 240, 0.2), rgba(183, 110, 121, 0.1)) 1;
+  }
+  .btn-primary {
+      background-color: theme('colors.primary');
+      color: theme('colors.on-primary');
+      transition: all 400ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .btn-primary:hover {
+      box-shadow: 0 0 20px rgba(233, 195, 73, 0.4);
+  }
+  .btn-secondary {
+      background: rgba(18, 20, 12, 0.4);
+      backdrop-filter: blur(12px);
+      border: 1px solid theme('colors.primary');
+      color: theme('colors.primary');
+      transition: all 400ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .btn-secondary:hover {
+      background: rgba(255, 178, 188, 0.1);
+  }
+  .card-hover {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .card-hover:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  }
+  .glow-bg {
+      background: radial-gradient(circle at center, rgba(233, 195, 73, 0.15) 0%, rgba(18, 20, 12, 0) 70%);
+  }
+  .service-list-item:hover .service-title {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+  }
+  .glass-card {
+      background-color: rgba(18, 20, 12, 0.6);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid transparent;
+      background-image: linear-gradient(rgba(255, 255, 240, 0.2), rgba(183, 110, 121, 0.1));
+      background-origin: border-box;
+      background-clip: padding-box, border-box;
+  }
+  .smooth-hover {
+      transition: all 400ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .glow-halo {
+      background: radial-gradient(circle, rgba(233,195,73,0.15) 0%, rgba(18,20,12,0) 70%);
+  }
+}
